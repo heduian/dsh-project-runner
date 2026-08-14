@@ -1,0 +1,46 @@
+{
+  "name": "river-dev-runner",
+  "description": "Floating dev-project runner for DeepSeek Harness: multi-project launch/stop/hot-reload (Flutter VM Service), workspace-grouped panel, AI project detection, live logs, editable config",
+  "version": "0.1.0",
+  "author": "riverblack",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heduian/dsh-project-runner.git"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "flutter",
+    "hot-reload",
+    "dev-runner"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ],
+      "platform": "web"
+    }
+  },
+  "license": "MIT",
+  "files": [
+    "lib/index.js",
+    "lib/client.js"
+  ]
+}
